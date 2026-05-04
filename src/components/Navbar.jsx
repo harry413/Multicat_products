@@ -11,7 +11,7 @@ export default function Navbar({ categories, selectedCategory, setSelectedCatego
         <Link to='/' className="text-xl md:text-2xl font-bold text-gray-300 cuesor-pointer">MultiCat</Link>
 
         <button
-          className="md:hidden text-gray-300 text-2xl"
+          className="md:hidden text-gray-200 text-2xl"
           onClick={() => setMenuOpen(!menuOpen)}
         >
           <IoMenu/>
